@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>PixelWave Studio — Portfolio (Enhanced)</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Portfolio (Nodo Gulbiani)</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="./images/code.png" sizes="32x32">
+<style>
+:root{
+  --bg:#070717;
+  --muted:#bfc7ff;
+  --accent-a:#7c3aed;
+  --accent-b:#4361ee;
+  --glass: rgba(255,255,255,0.04);
+  --card: rgba(255,255,255,0.02);
+  --max-width:1200px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:'Poppins',system-ui,Arial;color:#eef0ff;background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+nav{position:fixed;left:50%;transform:translateX(-50%);top:18px;z-index:999;display:flex;gap:18px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,0.04);backdrop-filter:blur(6px)}
+nav a{padding:8px 12px;border-radius:8px;color:#fff;font-weight:600;opacity:.95}
+nav a:hover{background:rgba(255,255,255,0.03)}
+nav .logo{font-weight:800;padding:6px 10px;border-radius:8px;background:linear-gradient(90deg,var(--accent-a),var(--accent-b));box-shadow:0 6px 30px rgba(67,97,238,0.12)}
+.scrolled{transform:translateX(-50%) scale(.98);box-shadow:0 10px 30px rgba(0,0,0,.6);}
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;padding:60px 20px;position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 10% 10%, rgba(124,58,237,0.08), transparent 10%),
+    linear-gradient(180deg, rgba(3,6,15,0.6), rgba(3,6,15,0.6)),
+    url('/mnt/data/A_digital_photograph_with_graphic_design_elements_.png') center/cover no-repeat;
+  background-attachment: fixed;
+}
+.shape{position:absolute;border-radius:50%;filter:blur(30px);opacity:.12;mix-blend-mode:screen;}
+.shape.one{width:480px;height:480px;left:-12%;top:10%;background:linear-gradient(90deg,var(--accent-a),var(--accent-b));transform:translateZ(0);}
+.shape.two{width:300px;height:300px;right:-8%;bottom:0;background:linear-gradient(90deg,var(--accent-b),#3ec1ff);opacity:.08;}
+.shape.three{width:160px;height:160px;left:40%;top:-6%;background:#ffffff10;opacity:.06;}
+.hero-inner{max-width:var(--max-width);margin:0 auto;display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+.hero-left{padding:20px}
+.brand{display:inline-block;padding:6px 12px;border-radius:999px;background:linear-gradient(90deg,var(--accent-a),var(--accent-b));color:#fff;font-weight:700;margin-bottom:12px}
+h1{font-size:40px;margin:0 0 12px;line-height:1.02}
+p.lead{margin:0 0 18px;color:var(--muted);font-size:15px;max-width:680px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 18px;border-radius:12px;font-weight:700;cursor:pointer;border:none}
+.btn-primary{background:linear-gradient(90deg,var(--accent-a),var(--accent-b));color:white;box-shadow:0 12px 40px rgba(67,97,238,0.12)}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#e8e7ff}
+.hero-right{display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center}
+.mock-device{width:260px;height:160px;border-radius:14px;background:linear-gradient(180deg,#00000022,#00000033);border:1px solid rgba(255,255,255,0.04);overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,0.6)}
+.mock-device img{width:100%;height:100%;object-fit:cover;display:block}
+.scroll-hint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);font-size:13px;color:rgba(255,255,255,0.7);opacity:.9}
+section{padding:80px 20px}
+.section-title{text-align:center;font-size:2.2rem;margin-bottom:34px;color:#e9d7ff}
+.cols{max-width:var(--max-width);margin:0 auto;display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:start}
+.features{display:grid;gap:16px}
+.feature{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);transition:transform .28s}
+.feature:hover{transform:translateY(-6px)}
+.feature h3{margin:0 0 8px;color:#e8e7ff}
+.feature p{margin:0;color:var(--muted);font-size:14px}
+.panel{background:linear-gradient(90deg,rgba(124,58,237,0.06),rgba(67,97,238,0.02));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.tech-list{display:grid;gap:8px}
+.tech-item{padding:8px;background:rgba(0,0,0,0.12);border-radius:8px;font-weight:700;color:#fff}
+.values{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.value{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);min-width:180px;text-align:center}
+.projects-grid{max-width:var(--max-width);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project-card{position:relative;border-radius:12px;overflow:hidden;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03);transition:transform .28s,box-shadow .28s}
+.project-card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(0,0,0,0.6)}
+.project-media{height:220px;background:#000;display:flex;align-items:center;justify-content:center}
+.project-media img{width:100%;height:100%;object-fit:cover}
+.project-info{padding:18px}
+.project-info h3{margin:0 0 8px;color:#dcd6ff}
+.project-info p{margin:0;color:var(--muted);font-size:14px}
+.project-actions{display:flex;gap:10px;margin-top:12px}
+.preview-badge{position:absolute;left:12px;top:12px;background:linear-gradient(90deg,var(--accent-a),var(--accent-b));padding:6px 10px;border-radius:8px;font-weight:700;color:#fff;font-size:13px}
+.testimonials{max-width:var(--max-width);margin:0 auto;position:relative}
+.test-slider{display:flex;gap:14px;overflow:hidden}
+.test-card{min-width:320px;background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.test-controls{display:flex;gap:10px;justify-content:center;margin-top:14px}
+.dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.06);cursor:pointer}
+.dot.active{background:linear-gradient(90deg,var(--accent-a),var(--accent-b))}
+.lightbox{position:fixed;inset:0;background:rgba(2,6,23,0.9);display:none;align-items:center;justify-content:center;z-index:1200}
+.lightbox.active{display:flex}
+.lightbox img{max-width:92%;max-height:86%;border-radius:10px;box-shadow:0 30px 100px rgba(0,0,0,0.85)}
+.contact-wrap{max-width:760px;margin:0 auto}
+.contact-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:#fff}
+textarea{min-height:120px;resize:vertical}
+footer{padding:32px 20px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);color:#bdb3ff;text-align:center}
+@media (max-width:1100px){
+  .hero-inner{grid-template-columns:1fr}
+  .projects-grid{grid-template-columns:repeat(2,1fr)}
+  .cols{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  nav{left:16px;transform:none}
+  .projects-grid{grid-template-columns:1fr}
+  .hero{background-attachment:scroll}
+  .mock-device{width:100%;height:140px}
+}
+.reveal{opacity:0;transform:translateY(18px);transition:all .7s cubic-bezier(.2,.9,.2,1)}
+.reveal.show{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div id="site-loader"><div class="spinner" aria-hidden="true"></div></div>
+
+<nav role="navigation" aria-label="Main navigation" id="mainNav">
+  <div class="logo">PixelWave</div>
+  <a href="#features">What we build</a>
+  <a href="#projects">Projects</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header class="hero" id="home" aria-label="Hero">
+  <div class="shape one" aria-hidden="true"></div>
+  <div class="shape two" aria-hidden="true"></div>
+  <div class="shape three" aria-hidden="true"></div>
+
+  <div class="hero-inner" id="heroInner">
+    <div class="hero-left">
+      <span class="brand">Nodo Gulbiani</span>
+      <h1>Crafting cross-platform experiences — fast, native, beautiful</h1>
+      <p class="lead">I build modern web and desktop apps with C++ performance cores and sleek JavaScript UI layers. Maintainable code, clear APIs and delightful UX delivered personally.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#projects">View Demos</a>
+        <a class="btn btn-ghost" href="#contact">Start a Project</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      
+      <div style="text-align:center;color:var(--muted);font-size:13px">Native logic (C++) + Modern UI (JS)</div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">Scroll to explore ↓</div>
+</header>
+
+<section id="features" class="reveal">
+  <div class="section-title">What I build</div>
+  <div class="cols">
+    <div>
+      <div class="features">
+        <div class="feature"><h3>Native-grade performance</h3><p>Core computations in portable C++ modules, compiled for desktop and server — speed where it matters.</p></div>
+        <div class="feature"><h3>Web-first front-end</h3><p>React/Angular UIs: accessible, component-driven, and fast to iterate.</p></div>
+        <div class="feature"><h3>Sync & Offline</h3><p>Optimized sync, background updates and resilient offline-first behavior.</p></div>
+        <div class="feature"><h3>Packaging & Releases</h3><p>CI pipelines, installers (Electron/Tauri) and reproducible builds for production delivery.</p></div>
+      </div>
+    </div>
+    <aside class="panel">
+      <div style="margin-bottom:12px"><strong style="color:#fff">Tech stack</strong></div>
+      <div class="tech-list">
+        <div class="tech-item">C++ • Native modules</div>
+        <div class="tech-item">JavaScript • React / Angular</div>
+        <div class="tech-item">Node.js • WebSockets / APIs</div>
+        <div class="tech-item">SQLite / Postgres</div>
+        <div class="tech-item">Docker • CI • Releases</div>
+      </div>
+      <div style="margin-top:18px">
+        <div style="font-weight:700;margin-bottom:8px;color:#fff">Core values</div>
+        <div class="values">
+          <div class="value">Quality</div>
+          <div class="value">Reliability</div>
+          <div class="value">Maintainability</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+
+
+<section id="testimonials" class="reveal">
+  <div class="section-title">Client Feedback</div>
+  <div class="testimonials">
+    <div class="test-slider" id="testSlider">
+      <div class="test-card" aria-live="polite">
+        <p style="opacity:.9">"Nodo delivered a stunning dashboard — performance and UI are exceptional. Communication is clear and timely."</p>
+        <div style="margin-top:10px;font-weight:700">— A. Johnson, Product</div>
+      </div>
+    </div>
+    <div class="test-controls" id="testControls" aria-hidden="false"></div>
+  </div>
+</section>
+
+
+
+<!-- Skills / Capabilities Section -->
+<section id="skills" class="reveal">
+  <div class="section-title">My Skills & Capabilities</div>
+  <div class="cols">
+    <div>
+      <p style="margin-bottom:16px;color:var(--muted);">
+        I am Nodo Gulbiani, a full-stack developer and designer. I work alone and deliver complete solutions from concept to deployment.
+      </p>
+      <div class="features">
+        <div class="feature">
+          <h3>Programming Languages</h3>
+          <p>C++, JavaScript (ES6+), Python, HTML5, CSS3, SQL</p>
+        </div>
+        <div class="feature">
+          <h3>Frameworks & Libraries</h3>
+          <p>React, Angular, Node.js, Electron, Tauri</p>
+        </div>
+        <div class="feature">
+          <h3>Tools & Platforms</h3>
+          <p>Git, Docker, Webpack, CI/CD pipelines, Cross-platform packaging</p>
+        </div>
+        <div class="feature">
+          <h3>Design & UX</h3>
+          <p>Responsive web design, Figma prototyping, UX/UI best practices</p>
+        </div>
+      </div>
+    </div>
+    <aside class="panel">
+      <div style="font-weight:700;margin-bottom:8px;color:#fff">Core Strengths</div>
+      <div class="values">
+        <div class="value">Performance-focused</div>
+        <div class="value">Clean Code</div>
+        <div class="value">Full Project Ownership</div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="reveal">
+  <div class="section-title">Selected Projects</div>
+  <div class="projects-grid">
+    <!-- Project 1 -->
+    <article class="project-card" data-preview="">
+      <div class="preview-badge">Preview</div>
+      <div class="project-media"><img src="https://soft-crumble-861f58.netlify.app/assets/game2-eGSCtzOg.png" alt="Project 1"></div>
+      <div class="project-info">
+        <h3>Car's Rental Project
+</h3>
+        <p>An online platform for booking car rentals, providing users with various car models, rental terms, and payment options.</p>
+        <div class="project-actions">
+          
+          <a class="primary" href="https://assignment-11-9153e.web.app/" target="_blank">View Live</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="project-card" data-preview="/mnt/data/project2.png">
+      <div class="project-media"><img src="https://soft-crumble-861f58.netlify.app/assets/game1-BIpCMeZE.png" alt="Project 2"></div>
+      <div class="project-info">
+        <h3>Games Review Project</h3>
+        <p>A platform to review the latest video games, allowing users to explore detailed reviews, ratings, and gameplay information.</p>
+        <div class="project-actions">
+          <button class="ghost preview-btn">Preview</button>
+          <a class="primary" href="https://assignment-10-212c3.web.app/" target="_blank">View Live</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="project-card" data-preview="/mnt/data/project3.png">
+      <div class="project-media"><img src="https://soft-crumble-861f58.netlify.app/assets/game3-DJxsdl2m.png" alt="Project 3"></div>
+      <div class="project-info">
+        <h3>Coupon Collecting Platform</h3>
+        <p>A digital marketplace for gadgets, offering users the ability to browse and purchase the latest tech products.</p>
+        <div class="project-actions">
+          <button class="ghost preview-btn">Preview</button>
+          <a class="primary" href="https://assignment-9-fb7fb.web.app/" target="_blank">View Live</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+<section id="contact" class="reveal">
+  <div class="section-title">Contact / Start a Project</div>
+  <div class="contact-wrap">
+    <div class="contact-card">
+      <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-grid">
+          <input name="name" placeholder="Your Name" required>
+          <input name="email" type="email" placeholder="Your Email" required>
+        </div>
+        <div style="margin:12px 0;">
+          <input name="company" placeholder="Company (optional)">
+        </div>
+        <div style="margin-bottom:12px;">
+          <textarea name="message" placeholder="Tell me about your project" required></textarea>
+        </div>
+        <div style="display:flex; gap:12px; justify-content:flex-end;">
+          <button class="ghost" type="reset">Reset</button>
+          <button class="primary" type="submit">Send Message</button>
+        </div>
+      </form>
+      <p style="text-align:center;margin-top:12px;opacity:.8">
+        Or email: 
+        <a href="mailto:info@pixelwavestudio.com">info@pixelwavestudio.com</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div style="max-width:var(--max-width);margin:0 auto;display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center">
+    <div style="font-weight:700">Nodo Gulbiani</div>
+
+
+<script>
+/* ---------- Loader fade ---------- */
+window.addEventListener('load', () => {
+  const loader = document.getElementById('site-loader');
+  loader.style.opacity = '0';
+  setTimeout(()=> loader.remove(), 600);
+});
+
+/* ---------- Navbar smooth scroll + active state + sticky small ---------- */
+const navLinks = document.querySelectorAll('nav a[href^="#"]');
+navLinks.forEach(a => a.addEventListener('click', e=>{
+  e.preventDefault();
+  const target = document.querySelector(a.getAttribute('href'));
+  if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+}));
+
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', ()=>{
+  if(window.scrollY > 40) nav.classList.add('scrolled'); else nav.classList.remove('scrolled');
+});
+
+/* ---------- Parallax background subtle movement ---------- */
+window.addEventListener('scroll', ()=>{
+  const hero = document.querySelector('.hero');
+  const y = window.scrollY;
+  // move radial shapes a little
+  document.querySelectorAll('.shape.one, .shape.two, .shape.three').forEach((s,i)=>{
+    const factor = (i+1) * 0.02;
+    s.style.transform = 'translateY(' + (y*factor) + 'px)';
+  });
+  // shift background position for depth
+  if(hero) hero.style.backgroundPosition = `center ${Math.max(-10, -y*0.08)}px`;
+});
+
+/* ---------- Intersection reveal animations ---------- */
+const revealObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(ent=>{
+    if(ent.isIntersecting){
+      ent.target.classList.add('show');
+      revealObserver.unobserve(ent.target);
+    }
+  });
+}, {threshold:0.12});
+
+document.querySelectorAll('.reveal, .feature, .project-card, .test-card').forEach(el=>{
+  el.classList.add('reveal');
+  revealObserver.observe(el);
+});
+
+/* ---------- Lightbox preview (projects) ---------- */
+const lightbox = document.getElementById('lightbox');
+const lbImg = lightbox.querySelector('img');
+document.querySelectorAll('.preview-btn').forEach(btn=>{
+  btn.addEventListener('click', (e)=>{
+    const card = e.target.closest('.project-card');
+    const src = card.getAttribute('data-preview') || card.querySelector('img')?.src;
+    lbImg.src = src;
+    lightbox.classList.add('active');
+    lightbox.setAttribute('aria-hidden','false');
+  });
+});
+lightbox.addEventListener('click', ()=>{ lightbox.classList.remove('active'); lightbox.setAttribute('aria-hidden','true'); lbImg.src=''; });
+
+/* ---------- Testimonials slider (simple auto + dots) ---------- */
+(function(){
+  const slider = document.getElementById('testSlider');
+  const slides = Array.from(slider.children);
+  const controls = document.getElementById('testControls');
+
+  let idx = 0;
+  function renderDots(){
+    controls.innerHTML = '';
+    slides.forEach((s,i)=>{
+      const dot = document.createElement('div');
+      dot.className = 'dot' + (i===0? ' active':'');
+      dot.addEventListener('click', ()=> go(i));
+      controls.appendChild(dot);
+    });
+  }
+  function go(i){
+    idx = i;
+    slider.style.transform = `translateX(-${i * (slides[0].offsetWidth + 14)}px)`;
+    Array.from(controls.children).forEach((d,j)=> d.classList.toggle('active', j===i));
+  }
+  function next(){
+    idx = (idx + 1) % slides.length;
+    go(idx);
+  }
+  // init (ensure widths ready)
+  setTimeout(()=>{
+    slider.style.transition = 'transform .6s cubic-bezier(.2,.9,.2,1)';
+    renderDots();
+    // auto advance
+    let timer = setInterval(next, 4500);
+    // pause on hover
+    slider.addEventListener('mouseenter', ()=> clearInterval(timer));
+    slider.addEventListener('mouseleave', ()=> timer = setInterval(next, 4500));
+    // set initial pos
+    go(0);
+    // responsive recalc
+    window.addEventListener('resize', ()=> go(idx));
+  }, 120);
+
+})();
+
+/* ---------- Contact form submit (Formspree) ---------- */
+const form = document.getElementById('contactForm');
+form.addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const data = new FormData(form);
+  const btn = form.querySelector('button[type="submit"]');
+  btn.disabled = true;
+  const origText = btn.textContent;
+  btn.textContent = 'Sending...';
+  try{
+    const res = await fetch(form.action, {method:'POST', body:data, headers:{'Accept':'application/json'}});
+    if(res.ok){ alert('Message sent — we will reply shortly'); form.reset(); }
+    else { alert('There was a problem sending the message.'); }
+  }catch(err){
+    alert('Network error — please email info@pixelwavestudio.com');
+  }
+  btn.disabled = false;
+  btn.textContent = origText;
+});
+
+/* ---------- Accessibility: keyboard esc to close lightbox ---------- */
+document.addEventListener('keydown', (e)=> {
+  if(e.key === 'Escape' && lightbox.classList.contains('active')){
+    lightbox.classList.remove('active');
+    lightbox.setAttribute('aria-hidden','true');
+    lbImg.src = '';
+  }
+});
+</script>
+</body>
+</html>
